@@ -1,0 +1,9 @@
+*.class
+out/
+build/
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+.env
+.env.*
